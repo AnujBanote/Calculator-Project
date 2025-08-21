@@ -1,0 +1,100 @@
+/* === Global Styling === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+}
+
+/* === Calculator Box === */
+.calculator {
+  background: #2b2d42;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.4);
+  width: 320px;
+}
+
+#inputBox {
+  width: 100%;
+  height: 70px;
+  border: none;
+  border-radius: 12px;
+  padding: 10px;
+  font-size: 2rem;
+  text-align: right;
+  margin-bottom: 15px;
+  background: #edf2f4;
+  color: #2b2d42;
+  box-shadow: inset 2px 2px 6px rgba(0,0,0,0.2);
+}
+
+/* === Buttons Grid === */
+.calculator div {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+}
+
+button {
+  flex: 1;
+  margin: 5px;
+  padding: 18px 0;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+  background: #8d99ae;
+  color: white;
+}
+
+/* === Hover & Active Effects === */
+button:hover {
+  background: #a8b3c7;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* === Operator Buttons === */
+.operator {
+  background: #ef233c;
+  color: #fff;
+}
+
+.operator:hover {
+  background: #d90429;
+}
+
+.ac {
+  background: #ff9f1c;
+  color: #fff;
+}
+.ac:hover {
+  background: #ff7e00;
+}
+.del {
+  background: #118ab2;
+  color: #fff;
+}
+.del:hover {
+  background: #0d6d91;
+}
+button.operator:last-child {
+  background: #06d6a0;
+  color: #fff;
+}
+button.operator:last-child:hover {
+  background: #05b386;
+}
